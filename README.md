@@ -19,7 +19,7 @@
 <a href="https://github.com/kimilooo/paybox-lens"><img src="assets/link-lens.svg" width="240" alt="Open PayBox Lens"></a>
 
 <br><br>
-
+[![ImagineArt Top 50 Certified](https://oss.imagine.art/badge/kimilooo.svg)](https://oss.imagine.art/cert/IA-2026-T50-D8FA3B67)
 ### 🌸 ACT I · MEET THE CREATOR
 
 **Hey, I'm Kimiloo.**
