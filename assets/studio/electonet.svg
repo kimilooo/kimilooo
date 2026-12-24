@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 475 124" role="img" aria-labelledby="title">
+<title id="title">ELECTONET · Server monitoring</title>
+<rect width="475" height="124" rx="18" fill="#FCEAF3"/>
+<rect x="1" y="1" width="473" height="122" rx="17" stroke="#CDB1DE" stroke-width="2" fill="none"/>
+<circle cx="398" cy="62" r="47" fill="#F3D6E6"/>
+<g transform="translate(338 10) scale(.98)"><g stroke="#75578D" stroke-width="3" stroke-linejoin="round"><rect x="26" y="20" width="72" height="28" rx="8" fill="#FFF8FC"/><rect x="26" y="55" width="72" height="28" rx="8" fill="#FFF8FC"/><path d="M52 34h35M52 69h35" stroke="#BD9AD8" stroke-linecap="round"/><circle cx="39" cy="34" r="4" fill="#DCA8DA" stroke="none"/><circle cx="39" cy="69" r="4" fill="#A99AD8" stroke="none"/></g><path d="M20 8q3 8 11 11-8 3-11 11-3-8-11-11 8-3 11-11Z" fill="#CA90C7"/></g>
+<path d="M24 23q3 7 10 10-7 3-10 10-3-7-10-10 7-3 10-10Z" fill="#BA83C9"/>
+<text x="40" y="36" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1.8" fill="#87659A" font-weight="700">PUBLIC PROJECT</text>
+<text x="24" y="73" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#503867">ELECTONET</text>
+<text x="24" y="97" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#76598E">Server monitoring</text>
+</svg>

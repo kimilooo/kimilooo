@@ -1,93 +1,90 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/cinema-intro-still.png">
-  <img src="assets/cinema-intro.gif" width="100%" alt="A cherry-pink film countdown welcoming you to Kimiloo's little cinema.">
-</picture>
+<img src="assets/studio/header.svg" width="100%" alt="Kimiloo — AI filmmaking and creative development. Meet my little lavender camera kitten.">
 
-<br>
+[♡ Find me on X](https://x.com/Kimilooweb3) &nbsp; · &nbsp; [Explore my repositories](https://github.com/kimilooo?tab=repositories) &nbsp; · &nbsp; [ImagineArt certification](https://oss.imagine.art/cert/IA-2026-T50-D8FA3B67)
 
-<img src="assets/sakura-poster.jpg" width="100%" alt="Kimiloo — AI, Art, Code. An original cherry-blossom cinema poster with a fictional adult illustrated muse, rose lights and black satin.">
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/casting-still.png">
-  <img src="assets/casting.gif" width="100%" alt="AI filmmaker. Creative builder. Web3 storyteller.">
-</picture>
-
-<a href="https://x.com/Kimilooweb3"><img src="assets/link-x.svg" width="240" alt="Say hi on X: @Kimilooweb3"></a>
-<a href="https://github.com/kimilooo?tab=repositories"><img src="assets/link-work.svg" width="240" alt="Browse my open-source projects"></a>
-<a href="https://github.com/kimilooo/paybox-lens"><img src="assets/link-lens.svg" width="240" alt="Open PayBox Lens"></a>
-
-<br><br>
 [![ImagineArt Top 50 Certified](https://oss.imagine.art/badge/kimilooo.svg)](https://oss.imagine.art/cert/IA-2026-T50-D8FA3B67)
-### 🌸 ACT I · MEET THE CREATOR
 
-**Hey, I'm Kimiloo.**
+</div>
 
-I make AI films, explore Web3, and turn ideas into things you can actually use.<br>
-Sometimes it's a cinematic story. Sometimes it's a dashboard.<br>
-Usually, there's a little pink in the plot.
+## 🌷 About me
 
-**Soft petals. Sharp ideas.**
+Hey, I'm **Kimiloo** ♡ I'm an AI filmmaker, creative developer and Web3 creator.
 
+I love turning ideas into cinematic stories, building useful software, and experimenting with tools that help people create. My favorite part is bringing art and engineering together, from directing a scene to making the workflow behind it easier to use.
+
+- 🎬 **Creating** AI films, animation, visual storytelling and cinematic edits.
+- 💻 **Building** creative tools, AI workflows, dashboards and developer utilities.
+- 🌐 **Exploring** Web3, agent systems and privacy-conscious software.
+
+## 🎀 Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/kimilooo/paybox-lens"><img src="assets/studio/paybox.svg" width="100%" alt="PayBox Lens project"></a>
 <br>
-
-### 🎞️ ACT II · NOW SHOWING
-
-<a href="https://github.com/kimilooo/paybox-lens">
-  <img src="assets/paybox-lens.svg" width="100%" alt="Featured project: PayBox Lens — an independent, open-source financial dashboard with local SQLite and privacy controls.">
-</a>
-
-An independent financial dashboard for PayBox.<br>
-Local SQLite, wallet activity, reports and privacy controls.
-
-[Explore the source](https://github.com/kimilooo/paybox-lens) ·
-[See the screenshots](https://github.com/kimilooo/paybox-lens#screenshots) ·
-[Report a bug](https://github.com/kimilooo/paybox-lens/issues/new?template=bug_report.yml)
-
-<a href="https://github.com/kimilooo/electonet">
-  <img src="assets/electonet.svg" width="100%" alt="Featured project: Electonet — a modern server monitoring dashboard with Matrix management and SSH architecture.">
-</a>
-
-Server monitoring, Matrix management and an SSH-based architecture.
-
-[Explore Electonet](https://github.com/kimilooo/electonet) ·
-[Browse the full collection](https://github.com/kimilooo?tab=repositories)
-
-<br>
-
-### 🎀 ACT III · BEHIND THE SCENES
-
-**The stories:** AI video · digital art · Web3 · creative experiments<br>
-**The builds:** useful dashboards · small tools · open-source projects<br>
-**The workflow:** Codex · Claude · VS Code · Higgsfield · ImagineArt · Remotion
-
-<br>
-
-<details>
-<summary><b>🎟️ Open the director's notes</b></summary>
-
-<br>
-
-I share what I build, what I learn, and what actually works.<br>
-Bug reports, thoughtful feedback and pull requests are welcome.<br>
-Have a creative project in mind? Find me on [X](https://x.com/Kimilooweb3).
-
-<br>
-
-This little cinema uses original artwork and self-hosted motion graphics.<br>
-The illustrated character is fictional; this is a creative identity, not a photograph.<br>
-[Artwork and animation notes](DESIGN.md)
-
-</details>
-
+An independent financial dashboard for PayBox, with local SQLite, wallet activity and privacy controls.
 <br><br>
+<a href="https://github.com/kimilooo/paybox-lens"><b>Source code</b></a> · <a href="https://github.com/kimilooo/paybox-lens#screenshots">Screenshots</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/kimilooo/electonet"><img src="assets/studio/electonet.svg" width="100%" alt="Electonet project"></a>
+<br>
+A lightweight server monitoring dashboard with Matrix management and an agentless SSH architecture.
+<br><br>
+<a href="https://github.com/kimilooo/electonet"><b>Source code</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/kimilooo/ledger-envoy"><img src="assets/studio/envoy.svg" width="100%" alt="Ledger Envoy project"></a>
+<br>
+An AI wallet agent designed to prepare actions and leave transaction approval to the user on a Ledger device.
+<br><br>
+<a href="https://github.com/kimilooo/ledger-envoy"><b>Source code</b></a> · <a href="https://kimilooo.github.io/ledger-envoy/">Demo</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/kimilooo/ledger-security-firewall"><img src="assets/studio/firewall.svg" width="100%" alt="Ledger Security Firewall project"></a>
+<br>
+An experimental transaction inspection tool for Ledger wallets, designed around calldata and intent checks.
+<br><br>
+<a href="https://github.com/kimilooo/ledger-security-firewall"><b>Source code</b></a>
+</td>
+</tr>
+</table>
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/end-credits-still.png">
-  <img src="assets/end-credits.gif" width="100%" alt="Falling sakura petals: Meet me where the ideas bloom. Made with curiosity, code and a little drama.">
-</picture>
+## 🪄 Open-source filmmaking
 
-<sub>WRITTEN, DIRECTED & BUILT BY <b>KIMILOO</b> · THANKS FOR WATCHING ♡</sub>
+I'm contributing ideas, code and tests to the ImagineArt open-source ecosystem, especially for planning shots and making AI video workflows more practical.
+
+| Repository | My proposed contribution |
+| --- | --- |
+| [CreativeWorkshop #320](https://github.com/imagine-art/CreativeWorkshop-for-Agents/pull/320) | 3D shot previews with camera paths and actor blocking |
+| [AnimationReelFarm #19](https://github.com/imagine-art/AnimationReelFarm/pull/19) | Camera timing that follows character movement and visual cues |
+| [Skills #20](https://github.com/imagine-art/skills/pull/20) | Local C++ camera rehearsal before AI video generation |
+| [CreativeWorkshop #277](https://github.com/imagine-art/CreativeWorkshop-for-Agents/pull/277) | Audio mixing with automatic music ducking |
+
+## 🧸 My toolkit
+
+| For building | For creating |
+| --- | --- |
+| C++ · Python · JavaScript · TypeScript | AI video · cinematography · motion design |
+| Node.js · React · SQLite | ImagineArt · Higgsfield · Remotion |
+| GitHub · Codex · Claude · VS Code | Storyboards · previsualization · editing |
+
+## 💌 Let's make something
+
+I share creative experiments, open-source work and little pieces of my filmmaking journey. If you're building something interesting, I would love to hear about it.
+
+- [Say hi on X](https://x.com/Kimilooweb3)
+- [Browse my public work](https://github.com/kimilooo?tab=repositories)
+
+<div align="center">
+
+<img src="assets/studio/closing.svg" width="100%" alt="Made with curiosity, care and a little sparkle. Kimiloo.">
+
+<sub>♡ Thanks for stopping by my little corner of GitHub.</sub>
 
 </div>

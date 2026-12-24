@@ -1,3 +1,26 @@
+# Kimiloo's lilac studio
+
+The current profile is a compact English introduction to Kimiloo's public creative and technical work. The palette uses plum, lilac, rose and soft cream. The lavender camera kitten and project illustrations are original vector artwork.
+
+## Current assets
+
+- `assets/studio/header.svg`: illustrated banner with a greeting and a camera kitten.
+- `assets/studio/paybox.svg`, `electonet.svg`, `envoy.svg`, and `firewall.svg`: matching project cards.
+- `assets/studio/closing.svg`: a small illustrated signature.
+- `tools/generate-studio-cards.py`: regenerates the four project cards using Python's standard library.
+
+The new graphics are static, lightweight, and self-contained, with accessible image descriptions. They do not load fonts, scripts, or tracking resources from third parties. The README retains the existing ImagineArt certification link and badge.
+
+Regenerate the project cards from the repository root:
+
+```sh
+python tools/generate-studio-cards.py
+```
+
+## Earlier Sakura Cinema design
+
+The following notes describe the earlier profile design. Its files and regeneration tools remain in the repository.
+
 # Kimiloo's Sakura Cinema
 
 An English GitHub profile with midnight-plum backgrounds, pearl serif lettering,
@@ -40,3 +63,4 @@ The image was made with the built-in image-generation tool, not the fallback CLI
 This profile uses the public brand Kimiloo, linked GitHub repositories and the X
 handle @Kimilooweb3. It includes no legal name, personal financial records, access
 tokens or private contact details.
+

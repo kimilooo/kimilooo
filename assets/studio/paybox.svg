@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 475 124" role="img" aria-labelledby="title">
+<title id="title">PAYBOX LENS · Local-first finance</title>
+<rect width="475" height="124" rx="18" fill="#F4E9FF"/>
+<rect x="1" y="1" width="473" height="122" rx="17" stroke="#CDB1DE" stroke-width="2" fill="none"/>
+<circle cx="398" cy="62" r="47" fill="#EAD5FA"/>
+<g transform="translate(338 10) scale(.98)"><rect x="23" y="32" width="75" height="51" rx="11" fill="#FFF7FC" stroke="#75578D" stroke-width="3"/><path d="M31 32v-9h54l9 9" fill="#D7C2F2" stroke="#75578D" stroke-width="3" stroke-linejoin="round"/><rect x="69" y="46" width="33" height="21" rx="8" fill="#DDB8E9" stroke="#75578D" stroke-width="2.6"/><circle cx="79" cy="56.5" r="3.6" fill="#75578D"/><path d="M36 74h22" stroke="#C39CD3" stroke-width="3" stroke-linecap="round"/></g>
+<path d="M24 23q3 7 10 10-7 3-10 10-3-7-10-10 7-3 10-10Z" fill="#BA83C9"/>
+<text x="40" y="36" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1.8" fill="#87659A" font-weight="700">PUBLIC PROJECT</text>
+<text x="24" y="73" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#503867">PAYBOX LENS</text>
+<text x="24" y="97" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#76598E">Local-first finance</text>
+</svg>
